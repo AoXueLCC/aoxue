@@ -1,0 +1,111 @@
+﻿/* =========================================================
+   字号层级：比原版整体放大一档
+   加载顺序在 style / light / pages 之后
+   ========================================================= */
+
+/* 顶栏 / 导航 / 按钮 */
+.topbar{font-size:12px}
+.brand__text{font-size:11.5px}
+.nav a{font-size:15px}
+.header__cta span{font-size:12px}
+.header__cta strong{font-size:14.5px}
+.btn{font-size:14px}
+.eyebrow{font-size:11.5px}
+
+/* 首页 */
+.hero__sub{font-size:clamp(16px,1.05vw,18px)}
+.hero__note{font-size:13px}
+.stat strong{font-size:25px}
+.stat span{font-size:11.5px}
+.hero__stats-link{font-size:12.5px}
+.section-head p{font-size:clamp(15px,1vw,17px)}
+.text-link{font-size:13px}
+
+/* 产品卡 */
+.product-card__kicker{font-size:11.5px}
+.product-card h3{font-size:26px}
+.product-card p{font-size:14.5px}
+.product-specs div{font-size:12.5px}
+.product-specs strong{font-size:13.5px}
+.tags span{font-size:11px}
+.product-card__link{font-size:12.5px}
+.product-card__index{font-size:10.5px}
+.product-card__energy{font-size:11px}
+.product-card__desc{font-size:14.5px!important;line-height:1.75!important}
+
+/* 车型页 */
+.catalog-hero p{font-size:16px}
+.catalog-meta{font-size:12.5px}
+.filter-chip{font-size:13.5px}
+.catalog-note{font-size:11.5px}
+.catalog-cta__eyebrow{font-size:10.5px}
+.catalog-cta p{font-size:13.5px}
+
+/* 为什么 / 场景 / 服务 */
+.why-card__num{font-size:11px}
+.why-card p{font-size:15px}
+.why-quote span{font-size:11.5px}
+.scenario-card__num{font-size:11px}
+.scenario-card__spec{font-size:11.5px}
+.scenario-card p:last-child{font-size:15px}
+.process-step > span{font-size:10px}
+.process-step p{font-size:15px}
+.network__label,.network__note{font-size:10.5px}
+.network__items span{font-size:11.5px}
+
+/* 联系 / 页脚 */
+.contact-copy > p{font-size:16px}
+.contact-addresses p{font-size:14.5px}
+.contact-addresses span{font-size:10.5px}
+.visit-card li{font-size:15px}
+.visit-card__note{font-size:10.5px}
+.footer{font-size:13.5px}
+.footer__nav a{font-size:13px}
+.footer__contact p{font-size:12.5px}
+.footer__bottom{font-size:10.5px}
+
+/* 关于 / 售后 / 联系独立页 */
+.page-hero p{font-size:17px}
+.about-copy p{font-size:16px;line-height:1.95}
+.about-points strong{font-size:13px}
+.value-card p{font-size:14.5px}
+.backing-main p{font-size:15px}
+.backing-item p{font-size:13.5px}
+.address-card p{font-size:14.5px}
+.address-card__actions a{font-size:13.5px}
+.service-card p{font-size:14.5px}
+.training-card p{font-size:14.5px}
+.course-list li{font-size:14px}
+.service-note{font-size:11.5px}
+.contact-main > p{font-size:15.5px}
+.contact-mini{font-size:13.5px}
+.contact-big-phone small{font-size:10.5px}
+.visit-panel li{font-size:14.5px}
+.visit-panel__note{font-size:10.5px}
+.tips-grid p{font-size:13.5px}
+.page-cta p{font-size:14px}
+
+@media (max-width:720px){
+  .nav a{font-size:15px}
+  .hero__sub{font-size:14.5px}
+  .hero__note{font-size:11.5px}
+  .section-head p{font-size:13.5px}
+  .product-card p{font-size:13px}
+  .product-specs div{font-size:11px}
+  .product-specs strong{font-size:12px}
+  .catalog-hero p{font-size:13.5px}
+  .catalog-meta{font-size:10.5px}
+  .filter-chip{font-size:12px}
+  .catalog-note{font-size:10px}
+  .scenario-card p:last-child{font-size:12.5px}
+  .process-step p{font-size:13px}
+  .contact-copy > p{font-size:13.5px}
+  .visit-card li{font-size:13px}
+  .footer{font-size:12px}
+  .footer__nav a{font-size:12px}
+  .page-hero p{font-size:14px}
+  .about-copy p,.backing-main p,.service-card p,.training-card p{font-size:14.5px}
+  .address-card p{font-size:13px}
+  .tips-grid p{font-size:12px}
+}
+
