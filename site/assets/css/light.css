@@ -315,3 +315,33 @@ body{background:#f7f9fa;color:var(--ink)}
   .showroom__caption strong{font-size:22px}
   .showroom__caption a{font-size:11px}
 }
+
+
+
+
+
+
+/* 首页 hero 车型切换 */
+.hero-thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:24px;max-width:560px}
+.hero-thumb{
+  display:flex;align-items:center;gap:7px;min-width:0;
+  padding:7px;border:1px solid var(--line);border-radius:12px;
+  background:#fff;cursor:pointer;text-align:left;
+  transition:border-color .2s ease,box-shadow .2s ease,transform .2s ease;
+}
+.hero-thumb:hover{border-color:rgba(11,79,138,.32);transform:translateY(-1px)}
+.hero-thumb.is-active{border-color:var(--blue);box-shadow:0 8px 20px rgba(11,79,138,.12)}
+.hero-thumb img{width:56px;height:42px;object-fit:contain;mix-blend-mode:multiply;flex:none}
+.hero-thumb span{font-size:11px;font-weight:700;color:var(--muted);line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-thumb.is-active span{color:var(--ink)}
+.hero-dots{display:flex;justify-content:center;gap:6px;margin-top:11px}
+.hero-dot{width:26px;height:4px;padding:0;border:0;border-radius:999px;background:#dbe6ea;cursor:pointer;transition:background .2s ease,width .2s ease}
+.hero-dot.is-active{width:34px;background:var(--blue)}
+@media (max-width:720px){
+  .hero-thumbs{margin-top:20px;max-width:none}
+  .hero-thumb{padding:5px;gap:5px}
+  .hero-thumb img{width:38px;height:30px}
+  .hero-thumb span{font-size:9px}
+  .hero-dots{margin-top:9px}
+}
+

@@ -84,19 +84,39 @@
           <span>成都新都 · 双流 两个看车点</span>
           <span>到店前电话确认现车</span>
         </div>
+
+        <div class="hero-thumbs" role="group" aria-label="热门车型切换">
+          <button class="hero-thumb is-active" type="button" data-slide="0" aria-pressed="true">
+            <img src="assets/img/products/t02.jpg" alt="福田奥铃智蓝">
+            <span>奥铃智蓝</span>
+          </button>
+          <button class="hero-thumb" type="button" data-slide="1" aria-pressed="false">
+            <img src="assets/img/products/t06.jpg" alt="江铃E路达">
+            <span>江铃E路达</span>
+          </button>
+          <button class="hero-thumb" type="button" data-slide="2" aria-pressed="false">
+            <img src="assets/img/products/t15.jpg" alt="吉利远程V8E">
+            <span>远程V8E</span>
+          </button>
+        </div>
       </div>
 
       <div class="hero__visual" data-reveal>
-        <div class="hero-car">
+        <div class="hero-car" id="heroCar">
           <div class="hero-car__top">
             <span>现车在店</span>
-            <span>福田 · 纯电</span>
+            <span id="heroBrand">福田 · 纯电</span>
           </div>
-          <img src="assets/img/products/t02.jpg" alt="福田奥铃智蓝冷藏车" fetchpriority="high">
+          <img id="heroImage" src="assets/img/products/t02.jpg" alt="福田奥铃智蓝冷藏车" fetchpriority="high">
           <div class="hero-car__bottom">
-            <strong>福田奥铃智蓝</strong>
-            <span>4.1 米货厢 · 100.46–140.41 kWh</span>
+            <strong id="heroName">福田奥铃智蓝</strong>
+            <span id="heroSpec">4.1 米货厢 · 100.46–140.41 kWh</span>
           </div>
+        </div>
+        <div class="hero-dots" role="group" aria-label="切换车型">
+          <button class="hero-dot is-active" type="button" data-slide="0" aria-label="福田奥铃智蓝" aria-pressed="true"></button>
+          <button class="hero-dot" type="button" data-slide="1" aria-label="江铃E路达" aria-pressed="false"></button>
+          <button class="hero-dot" type="button" data-slide="2" aria-label="吉利远程V8E" aria-pressed="false"></button>
         </div>
       </div>
     </div>
@@ -112,7 +132,6 @@
     </div>
   </section>
 
-  <!-- 首页车型图库：展示8款；完整18款见 products.html -->
   <section class="section section--products" id="products">
     <div class="container">
       <div class="section-head section-head--row">
@@ -291,7 +310,7 @@
   <section class="showroom" aria-label="四川营销服务中心实景">
     <div class="container">
       <figure class="showroom__frame" data-reveal>
-        <img src="assets/img/hero-storefront.jpg" alt="奥雪致行四川营销服务中心实景" loading="lazy">
+        <img src="assets/img/showroom-wide.jpg" alt="奥雪致行四川营销服务中心实景" loading="lazy">
         <figcaption class="showroom__caption">
           <span class="showroom__badge">成都 · 四川营销服务中心</span>
           <strong>看车、交付、售后，都在本地</strong>
@@ -533,4 +552,6 @@
 <script src="assets/js/main.js" defer></script>
 </body>
 </html>
+
+
 

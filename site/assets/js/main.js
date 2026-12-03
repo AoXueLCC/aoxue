@@ -47,6 +47,79 @@
     revealEls.forEach((el) => el.classList.add('is-visible'));
   }
 
+  // Home hero model switcher
+  const heroCar = document.getElementById('heroCar');
+  if (heroCar) {
+    const heroImage = document.getElementById('heroImage');
+    const heroName = document.getElementById('heroName');
+    const heroSpec = document.getElementById('heroSpec');
+    const heroBrand = document.getElementById('heroBrand');
+    const heroThumbs = [...document.querySelectorAll('.hero-thumb')];
+    const heroDots = [...document.querySelectorAll('.hero-dot')];
+    const heroSlides = [
+      { img: 'assets/img/products/t02.jpg', alt: '福田奥铃智蓝冷藏车', brand: '福田 · 纯电', name: '福田奥铃智蓝', spec: '4.1 米货厢 · 100.46–140.41 kWh' },
+      { img: 'assets/img/products/t06.jpg', alt: '江铃E路达冷藏车', brand: '江铃 · 纯电', name: '江铃E路达', spec: '4 米货厢 · 100 / 140 kWh' },
+      { img: 'assets/img/products/t15.jpg', alt: '吉利远程V8E冷藏车', brand: '吉利远程 · 纯电', name: '吉利远程V8E', spec: '3 米货厢 · 51.39 kWh' }
+    ];
+    let heroIndex = 0;
+    let heroTimer = null;
+    let heroPaused = false;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    const applyHeroSlide = (index) => {
+      heroIndex = (index + heroSlides.length) % heroSlides.length;
+      const slide = heroSlides[heroIndex];
+      heroImage.src = slide.img;
+      heroImage.alt = slide.alt;
+      heroBrand.textContent = slide.brand;
+      heroName.textContent = slide.name;
+      heroSpec.textContent = slide.spec;
+      heroThumbs.forEach((button, i) => {
+        const active = i === heroIndex;
+        button.classList.toggle('is-active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+      heroDots.forEach((button, i) => {
+        const active = i === heroIndex;
+        button.classList.toggle('is-active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+    };
+
+    const stopHeroTimer = () => {
+      if (heroTimer) window.clearInterval(heroTimer);
+      heroTimer = null;
+    };
+
+    const startHeroTimer = () => {
+      stopHeroTimer();
+      if (reduceMotion) return;
+      heroTimer = window.setInterval(() => {
+        if (!heroPaused) applyHeroSlide(heroIndex + 1);
+      }, 5000);
+    };
+
+    heroThumbs.forEach((button) => {
+      button.addEventListener('click', () => {
+        applyHeroSlide(Number(button.dataset.slide));
+        startHeroTimer();
+      });
+    });
+    heroDots.forEach((button) => {
+      button.addEventListener('click', () => {
+        applyHeroSlide(Number(button.dataset.slide));
+        startHeroTimer();
+      });
+    });
+    heroCar.addEventListener('mouseenter', () => { heroPaused = true; });
+    heroCar.addEventListener('mouseleave', () => { heroPaused = false; });
+    heroCar.addEventListener('focusin', () => { heroPaused = true; });
+    heroCar.addEventListener('focusout', () => { heroPaused = false; });
+
+    applyHeroSlide(0);
+    startHeroTimer();
+  }
+
   // Product catalog filters
   const filterButtons = [...document.querySelectorAll('.filter-chip')];
   const catalogGrid = document.getElementById('catalogGrid');
