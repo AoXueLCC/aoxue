@@ -345,3 +345,29 @@ body{background:#f7f9fa;color:var(--ink)}
   .hero-dots{margin-top:9px}
 }
 
+
+/* 蓝色品牌导航栏 */
+.site-header{
+  background:var(--blue);
+  border-bottom:1px solid rgba(255,255,255,.14);
+}
+.site-header.is-scrolled{background:var(--blue-dark);box-shadow:0 12px 34px rgba(7,26,35,.16)}
+.site-header .brand img{filter:brightness(0) invert(1)}
+.brand__text{color:rgba(255,255,255,.68);border-left-color:rgba(255,255,255,.22)}
+.nav a{color:rgba(255,255,255,.76)}
+.nav a:hover,.nav a.is-active{color:#fff}
+.nav a::after{background:var(--ice)}
+.header__cta{
+  background:rgba(255,255,255,.1);
+  border-color:rgba(255,255,255,.3);
+  box-shadow:none;color:#fff;
+}
+.header__cta:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.5)}
+.header__cta span{color:rgba(255,255,255,.72)}
+.header__cta .icon{color:#fff}
+.menu-toggle{border-color:rgba(255,255,255,.32)}
+.menu-toggle span{background:#fff}
+@media (max-width:980px){
+  .site-header{background:var(--blue)}
+  .site-header.is-scrolled{background:var(--blue-dark)}
+}
