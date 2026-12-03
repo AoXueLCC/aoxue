@@ -1,4 +1,4 @@
-/* =========================================================
+﻿/* =========================================================
    独立页面：关于 / 售后 / 联系
    ========================================================= */
 
@@ -133,4 +133,45 @@
   .page-cta__actions{width:100%}
   .page-cta__actions .btn{flex:1}
   .contact-big-phone{font-size:34px}
+}
+
+/* 高德地图 */
+.map-shell{
+  position:relative;height:440px;overflow:hidden;
+  border:1px solid var(--line);border-radius:20px;
+  background-color:#eef5f7;
+  background-image:linear-gradient(rgba(11,79,138,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.055) 1px,transparent 1px);
+  background-size:34px 34px;
+}
+.amap{position:absolute;inset:0;z-index:1}
+.map-fallback{
+  position:absolute;inset:0;z-index:2;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:8px;text-align:center;padding:24px;
+}
+.map-fallback.is-hidden{display:none}
+.map-fallback span{font-size:10px;font-weight:800;letter-spacing:.12em;color:var(--blue)}
+.map-fallback strong{font-size:22px;letter-spacing:-.03em}
+.map-fallback p{font-size:12px;line-height:1.9;color:var(--muted)}
+.map-fallback__links{display:flex;gap:10px;margin-top:4px}
+.map-fallback__links a{
+  padding:7px 12px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:11px;font-weight:700;color:var(--ink);
+}
+.map-fallback__links a:first-child{background:var(--blue);border-color:var(--blue);color:#fff}
+.map-links{display:flex;justify-content:space-between;gap:12px;margin-top:11px;flex-wrap:wrap}
+.map-links a{font-size:11px;font-weight:700;color:var(--blue);border-bottom:1px solid rgba(11,79,138,.22);padding-bottom:2px}
+.map-links a:hover{color:var(--blue-dark);border-color:var(--blue-dark)}
+.amap-label{
+  padding:4px 9px;border-radius:999px;background:#fff;border:1px solid rgba(11,79,138,.16);
+  box-shadow:0 6px 16px rgba(7,26,35,.14);font-size:11px;font-weight:800;color:var(--ink);white-space:nowrap;
+}
+.amap-info{min-width:190px;padding:12px 14px;font-family:inherit}
+.amap-info strong{display:block;font-size:14px;color:var(--ink)}
+.amap-info span{display:block;margin-top:5px;font-size:11px;line-height:1.7;color:var(--muted)}
+@media (max-width:720px){
+  .map-shell{height:320px;border-radius:16px}
+  .map-fallback strong{font-size:19px}
+  .map-links{flex-direction:column;gap:7px}
+  .map-links a{font-size:10.5px}
 }

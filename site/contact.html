@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -15,6 +15,7 @@
 <script>document.documentElement.classList.add('js');</script>
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="stylesheet" href="assets/css/light.css">
+<link rel="stylesheet" href="assets/css/type.css">
 <link rel="stylesheet" href="assets/css/pages.css">
 <link rel="stylesheet" href="assets/css/type.css">
 <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
@@ -117,10 +118,32 @@
     </div>
   </section>
 
+  <section class="page-section page-section--soft">
+    <div class="container">
+      <div class="section-head">
+        <div data-reveal><div class="eyebrow"><span></span>MAP / 03</div><h2>在高德地图上看两个点位</h2></div>
+        <p data-reveal>新都看商用车，双流看交付中心。地图加载后可以直接看位置；点标记或下方链接可唤起高德导航。</p>
+      </div>
+      <div class="map-shell" data-reveal>
+        <div id="amap" class="amap" aria-label="高德地图"></div>
+        <div class="map-fallback" id="mapFallback">
+          <span>成都 · 新都 / 双流</span>
+          <strong>两个看车点</strong>
+          <p>新都：晨明汽车港 22 栋<br>双流：会缘汽配城 14 栋 1 层</p>
+          <div class="map-fallback__links"><a href="tel:18084808070">电话预约</a><a href="#visit">看地址</a></div>
+        </div>
+      </div>
+      <div class="map-links">
+        <a href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%B8%82%E6%96%B0%E9%83%BD%E5%8C%BA%E6%99%A8%E6%98%8E%E6%B1%BD%E8%BD%A6%E6%B8%AF&city=%E6%88%90%E9%83%BD" target="_blank" rel="noopener">新都看车点 · 高德导航 ↗</a>
+        <a href="https://uri.amap.com/search?keyword=%E6%88%90%E9%83%BD%E5%B8%82%E5%8F%8C%E6%B5%81%E5%8C%BA%E4%BC%9A%E7%BC%98%E6%B1%BD%E9%85%8D%E5%9F%8E&city=%E6%88%90%E9%83%BD" target="_blank" rel="noopener">双流看车点 · 高德导航 ↗</a>
+      </div>
+    </div>
+  </section>
+
   <section class="page-section">
     <div class="container">
       <div class="section-head">
-        <div data-reveal><div class="eyebrow"><span></span>BEFORE YOU COME / 03</div><h2>来之前，准备三件事</h2></div>
+        <div data-reveal><div class="eyebrow"><span></span>BEFORE YOU COME / 04</div><h2>来之前，准备三件事</h2></div>
         <p data-reveal>信息越具体，现场看车越高效。</p>
       </div>
       <div class="tips-grid">
@@ -171,7 +194,7 @@
 <a class="mobile-call" href="tel:18084808070" aria-label="拨打看车热线"><svg class="icon"><use href="#i-phone"/></svg>电话预约看车</a>
 
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/map-config.js"></script>
+<script src="assets/js/map.js" defer></script>
 </body>
 </html>
-
-
